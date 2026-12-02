@@ -66,3 +66,4 @@ Teaches real-world supply chain use cases.
 
 # RESULT : 
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3406b6d7-4d83-4b51-bd11-3afe4f8e7d15" />
